@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+My name is Bodhit Singh, I'm currently pursuing MCA from Graphic Era Hill University Dehradun.
+
+This is my first repository, I'm learning new things and today it is Git and Github.
+I will be updating this as soon as i have something to share, till then ciao!
 <!--
 **Bodhitsingh/Bodhitsingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
